@@ -1,25 +1,37 @@
-1. build
+### source
+
+- https://github.com/tuem/resembla/tree/grpc-sample/misc/grpc
+  - server program: src/resembla_server.cpp
+  - client program: python/resembla_client.py
+  - gRPC service definitions: protos/resembla.proto
+  - generation script: generate_grpc_templates.sh
+  - generated files: include/, src/grpc/, python/resembla_pb2*
+
+### build
 ```sh
+# build libresembla
 cd src
 make
 sudo make install
+# build resembla_index
 cd executable
 make
 sudo make install
 cd ../../
+# build gRPC server sample
 cd misc/grpc/src
 make
 ```
 
-2. run server
+### run server
 ```sh
 resembla_index ../../../misc/sample/apple.tsv
 ./resembla_server ../../../misc/sample/apple.tsv
 ```
 
-3. run client
+### run client
 ```sh
 # launch another shell
 # move to project root
-./misc/grpc/python/sample_client.py
+./misc/grpc/python/resembla_client.py [queries]
 ```
