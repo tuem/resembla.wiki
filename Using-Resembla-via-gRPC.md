@@ -1,3 +1,11 @@
+### Overview
+
+- gRPC server and client sample program
+- request
+  - query: string
+- response:
+  - sorted list of {text, similarity}
+
 ### Sample code
 
 - https://github.com/tuem/resembla/tree/grpc-sample/misc/grpc
@@ -8,6 +16,7 @@
   - generated files: include/, src/grpc/, python/resembla_pb2*
 
 ### Build
+
 ```sh
 # build libresembla
 cd src
@@ -24,12 +33,14 @@ make
 ```
 
 ### Run server
+
 ```sh
 resembla_index ../../../misc/sample/apple.tsv
 ./resembla_server ../../../misc/sample/apple.tsv
 ```
 
 ### Run client
+
 ```sh
 # launch another shell
 # move to project root
