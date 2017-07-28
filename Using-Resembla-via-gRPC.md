@@ -1,4 +1,4 @@
-### source
+### Sample code
 
 - https://github.com/tuem/resembla/tree/grpc-sample/misc/grpc
   - server program: src/resembla_server.cpp
@@ -7,7 +7,7 @@
   - generation script: generate_grpc_templates.sh
   - generated files: include/, src/grpc/, python/resembla_pb2*
 
-### build
+### Build
 ```sh
 # build libresembla
 cd src
@@ -23,13 +23,13 @@ cd misc/grpc/src
 make
 ```
 
-### run server
+### Run server
 ```sh
 resembla_index ../../../misc/sample/apple.tsv
 ./resembla_server ../../../misc/sample/apple.tsv
 ```
 
-### run client
+### Run client
 ```sh
 # launch another shell
 # move to project root
