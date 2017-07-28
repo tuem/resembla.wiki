@@ -1,5 +1,3 @@
-# Use Resembla via gRPC
-
 1. build
 ```sh
 cd src
